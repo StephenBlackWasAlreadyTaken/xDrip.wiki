@@ -20,5 +20,4 @@ Thats it, unplug and be on your merry way!
 * Also, the number may be a few points different, this is kind of a mystery to me, Dexcom seems to like staying lower by a couple points!
 * If you want the numbers to most accurately reflect the Dexcom you should turn off predictive values in the DexDrip settings
 
-#### Huge thanks to Adrian de Croy, because he's still the most clever guy around and this is all based on his work!
-
+##### Huge thanks to Adrian de Croy, this is all based on his work! Also the entire NightScout team, their Android Uploader code is huge in making this possible, I just modified it a bit for my needs!!

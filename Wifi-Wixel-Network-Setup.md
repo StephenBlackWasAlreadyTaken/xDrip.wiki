@@ -1,3 +1,5 @@
+![full setup](http://imgur.com/OK8UGLd)
+
 # Wifi Wixel Network Setup:
 This adds a way to connect the dexdrip to cheep (~40-50$) android mini-pc in order to collect readings from many places. For example, one can have 3 mini-pcs running in different rooms at home and 2 at school.
 

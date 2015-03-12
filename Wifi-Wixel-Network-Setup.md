@@ -1,13 +1,13 @@
 ![full setup](http://imgur.com/OK8UGLd.jpg)
 
 # Wifi Wixel Network Setup:
-This adds a way to connect the dexdrip to cheep (~40-50$) android mini-pc in order to collect readings from many places. For example, one can have 3 mini-pcs running in different rooms at home and 2 at school.
+This adds a way to connect the xDrip to cheep (~40-50$) android mini-pc in order to collect readings from many places. For example, one can have 3 mini-pcs running in different rooms at home and 2 at school.
 
 Think of it like a little network of wixels, all listening as you move throughout your house!
 
 Theoretically, it could also be used with an android phone instead of an android mini-pc (perhaps an old phone you no longer use!?)
 
-The device you use will open a tcp port that the dexdrip can connect to. If connecting at home, then connection does not depend on remote servers availability (like azure or mongo-labs).
+The device you use will open a tcp port that the xDrip can connect to. If connecting at home, then connection does not depend on remote servers availability (like azure or mongo-labs).
 
 At home, you can use a router to forward your external ip to the devices port. This would allow you to read the data from anywhere over the Internet.
 
@@ -17,14 +17,14 @@ This helps in some network connections like a NAT that one can not configure for
 The Devices also write every 5 minutes we are alive, in order to help one know the system status. As of writing this document there is no program that reads it, but we hope to have soon.
 
 
-## IN order to connect DexDrip to an android mini pc you will need to get the following:
+## IN order to connect xDrip to an android mini pc you will need to get the following:
 
 1) A wixel.
 
 2) Some android mini pc or other easily rooted android device. (Was tested on android 4.1 and 4.2.2)
 
 ## Preparing the wixel. 
-Please follow the instructions on the dexdrip project.
+Please follow the instructions on the xDrip project.
 Set your wixel code up using `usbEnabled = 1` and `do_close_usb = 0` (we will probably add a dont sleep option in the future as power conservation should not be a concern in this setup)
 
 ## Android mini-pc/device:
@@ -63,7 +63,7 @@ _On settings you can configure 3 things (all are optional, you don't have to do 
 
 **Make sure you know the ip and port that you are using.** _(The ip can be found in settings->about phone->status)._
 
-### Configure the DexDrip to work with the mini-pc.
+### Configure the xDrip to work with the mini-pc.
 
 In settings, choose the wifi wixel collection method.
 

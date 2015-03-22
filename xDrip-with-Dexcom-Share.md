@@ -1,5 +1,6 @@
 __Please note: this is NOT created by or supported by Dexcom__
 
+
 ## What is it?
 
 If you have a Dexcom Share receiver and an android device, this will allow you to retrieve data from the receiver wirelessly (Through the magic of Bluetooth Low Energy)
@@ -41,3 +42,6 @@ One thing to note about lollipop, since its so good at connecting and disconnect
   * Go into the menu again and choose start sensor, then enter the approximate time and date the sensor started
 
 Thats it, just wait a bit, if after about 5 minutes you dont have any data on your graph, follow the steps I described above for disconnecting in the KitKat vs Lollipop section!
+
+# Download Here:
+ __Beta 2__ http://bit.ly/19HhryP

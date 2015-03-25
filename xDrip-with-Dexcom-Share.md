@@ -43,5 +43,10 @@ One thing to note about lollipop, since its so good at connecting and disconnect
 
 Thats it, just wait a bit, if after about 5 minutes you dont have any data on your graph, follow the steps I described above for disconnecting in the KitKat vs Lollipop section!
 
+## Whats new in this version???
+* Filtered data now sending in expected format
+* Fix a crash that happened when unpairing from the phone settings rather than the app
+* Fix a crash that could happen if the share disconnects mid reading
+
 # Download Here:
-###  __Beta 2__  -  [xDrip with Share2 Support, Beta2](http://bit.ly/19HhryP)
+###  __Beta 3 (3/24/15)__  -  [xDrip with Share2 Support, Beta3](http://bit.ly/1HBTRBt)

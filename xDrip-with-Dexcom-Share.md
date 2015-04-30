@@ -18,9 +18,10 @@ If you have a Dexcom Share receiver and an android device, this will allow you t
 ## KitKat vs Lollipop!
 The bluetooth implementation on kitkat has many bugs. These bugs mean that if your device becomes disconnected from the Dexcom Reciever (this would happen if you go out of range from it or reboot the phone or turn bluetooth off or anything like that) then there is no way for the two devices to connect back together on their own again, You will have to tell each device to forget each other before they can connect again.
 
-To tell xDrip to forget the share, open the xDrip menu and choose system status. In there choose forget device.
-Next, on the Dexcom, go into the menu -> Settings -> Share -> Forget Device, then choose to turn shares bluetooth back on.
-Now, in xDrip, choose scan for bt and select the Dexcom again. You should be back up and running in about a minute!!
+__To tell xDrip to forget the share__
+* open the xDrip menu and choose system status. In there choose forget device.
+* Next, on the Dexcom, go into the menu -> Settings -> Share -> Forget Device, then choose to turn shares bluetooth back on.
+* Now, in xDrip, choose scan for bt and select the Dexcom again. You should be back up and running in about a minute!!
 
 If your device has the option to update to Lollipop, I highly recommend it!! Then you wont need to deal with the issue explained above.
 One thing to note about lollipop, since its so good at connecting and disconnecting, it actually disconnects between each reading, so if you are worried by seeing not connected on the system status page, dont worry, it should only try to connect about once every 5 minutes!
@@ -43,10 +44,8 @@ One thing to note about lollipop, since its so good at connecting and disconnect
 
 Thats it, just wait a bit, if after about 5 minutes you dont have any data on your graph, follow the steps I described above for disconnecting in the KitKat vs Lollipop section!
 
-## Whats new in this version???
-* Filtered data now sending in expected format
-* Fix a crash that happened when unpairing from the phone settings rather than the app
-* Fix a crash that could happen if the share disconnects mid reading
+__Don't see any data yet?__
+  Follow the steps described above in order to have both devices forget each other!
 
-# Download Here:
-###  __Beta 3 (3/24/15)__  -  [xDrip with Share2 Support, Beta3](http://bit.ly/1HBTRBt)
+__Ready to start uploading to the cloud (NightScout)??__
+  Follow the steps for [connecting xDrip to NightScout](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Uploading-from-xDrip-to-NightScout)

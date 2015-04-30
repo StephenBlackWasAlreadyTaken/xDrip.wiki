@@ -7,9 +7,9 @@ If you have a Dexcom Share receiver and an android device, this will allow you t
 
 
 ## Things to Note:
-* This uses Dexcoms Algorithm __NOT__ the xDrip custom algorithm.
+* __This uses Dexcoms Algorithm__ not the xDrip custom algorithm.
 * This __DOES__ fetch raw data and calibrations and send them to NightScout
-* If your android phone is running KitKat(4.3 or 4.4), you may have a hard time reconnecting after a disconnect, read
+* If your android phone is running KitKat(4.3 or 4.4), you may have a hard time reconnecting after a disconnect, read the section below on kitkat vs lollipop
 
 ## How to Set up the app:
 * Install it!
@@ -33,8 +33,9 @@ __Don't see any data yet?__
 
 __Ready to start uploading to the cloud (NightScout)??__
   * Follow the steps for [connecting xDrip to NightScout](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Uploading-from-xDrip-to-NightScout)
+
 ## KitKat vs Lollipop!
-The bluetooth implementation on kitkat has many bugs. These bugs mean that if your device becomes disconnected from the Dexcom Reciever (this would happen if you go out of range from it or reboot the phone or turn bluetooth off or anything like that) then there is no way for the two devices to connect back together on their own again, You will have to tell each device to forget each other before they can connect again.
+The bluetooth implementation on kitkat has many bugs. These bugs mean that sometimes if your device becomes disconnected from the Dexcom Receiver (this would happen if you go out of range from it or reboot the phone or turn bluetooth off or anything like that) it may be difficult for the two devices to connect back together on their own again, You will have to tell each device to forget each other by following the steps below. To check your android version, on your phone go into settings -> About Phone -> Android version (5.0 and above is lollipop, 4.3 - 4.4.4 are kitkat)
 
 ## Reconnecting Devices if they are unable to pair properly
 _If running kitkat or on an initial setup you may have a hard time getting the devices to connect, follow these steps_

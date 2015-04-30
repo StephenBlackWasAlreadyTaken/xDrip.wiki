@@ -7,25 +7,9 @@ If you have a Dexcom Share receiver and an android device, this will allow you t
 
 
 ## Things to Note:
-* While your collection service is set to DexcomShare, you will not be able to calibrate in app, all calibrations must take place on the dexcom reciever.
-* You will not be using the xDrip algorithm, You will be using Dexcoms own algorithm and calculated values!
-* Turning on predictions wont do anything, they are disabled since you are using Dexcoms calculations.
-* This DOES fetch raw data and calibrations and send them to NightScout
-* Uploading to Dexcoms servers from this app has been temporarily disabled until I get a chance to talk with them.
-* This integrates with NightWatch! Yay! That means you can have your Dexcom Share numbers on your watch!!
-* This also (might) work with the camping mode watchface from NightScout. (I dont have a pebble to test it, please let me know if it does not work or if there are errors on the pebble)
-
-## KitKat vs Lollipop!
-The bluetooth implementation on kitkat has many bugs. These bugs mean that if your device becomes disconnected from the Dexcom Reciever (this would happen if you go out of range from it or reboot the phone or turn bluetooth off or anything like that) then there is no way for the two devices to connect back together on their own again, You will have to tell each device to forget each other before they can connect again.
-
-__To tell xDrip to forget the share__
-* open the xDrip menu and choose system status. In there choose forget device.
-* Next, on the Dexcom, go into the menu -> Settings -> Share -> Forget Device, then choose to turn shares bluetooth back on.
-* Now, in xDrip, choose scan for bt and select the Dexcom again. You should be back up and running in about a minute!!
-
-If your device has the option to update to Lollipop, I highly recommend it!! Then you wont need to deal with the issue explained above.
-One thing to note about lollipop, since its so good at connecting and disconnecting, it actually disconnects between each reading, so if you are worried by seeing not connected on the system status page, dont worry, it should only try to connect about once every 5 minutes!
-
+* This uses Dexcoms Algorithm __NOT__ the xDrip custom algorithm.
+* This __DOES__ fetch raw data and calibrations and send them to NightScout
+* If your android phone is running KitKat(4.3 or 4.4), you may have a hard time reconnecting after a disconnect, read
 
 ## How to Set up the app:
 * Install it!
@@ -49,3 +33,15 @@ __Don't see any data yet?__
 
 __Ready to start uploading to the cloud (NightScout)??__
   * Follow the steps for [connecting xDrip to NightScout](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Uploading-from-xDrip-to-NightScout)
+## KitKat vs Lollipop!
+The bluetooth implementation on kitkat has many bugs. These bugs mean that if your device becomes disconnected from the Dexcom Reciever (this would happen if you go out of range from it or reboot the phone or turn bluetooth off or anything like that) then there is no way for the two devices to connect back together on their own again, You will have to tell each device to forget each other before they can connect again.
+
+## Reconnecting Devices if they are unable to pair properly
+_If running kitkat or on an initial setup you may have a hard time getting the devices to connect, follow these steps_
+* Open the xDrip menu and choose system status. In there choose forget device.
+* Next, on the Dexcom, go into the menu -> Settings -> Share -> Forget Device, then choose to turn shares bluetooth back on.
+* Now, in xDrip, choose scan for bt and select the Dexcom again. You should be back up and running in about a minute!!
+
+If your device has the option to update to Lollipop, I highly recommend it!! Then you wont need to deal with the issue explained above.
+One thing to note about lollipop, since its so good at connecting and disconnecting, it actually disconnects between each reading, so if you are worried by seeing not connected on the system status page, dont worry, it should only try to connect about once every 5 minutes!
+

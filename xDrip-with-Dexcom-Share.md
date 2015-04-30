@@ -1,4 +1,4 @@
-__Please note: this is NOT created by or supported by Dexcom__
+###### __Please note: this is NOT created by or supported by Dexcom__
 
 
 ## What is it?

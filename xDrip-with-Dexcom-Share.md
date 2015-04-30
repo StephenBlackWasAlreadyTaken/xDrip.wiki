@@ -45,9 +45,7 @@ One thing to note about lollipop, since its so good at connecting and disconnect
 Thats it, just wait a bit, if after about 5 minutes you dont have any data on your graph, follow the steps I described above for disconnecting in the KitKat vs Lollipop section!
 
 __Don't see any data yet?__
-  
-  Follow the steps described above in order to have both devices forget each other!
+  * Follow the steps described above in order to have both devices forget each other!
 
 __Ready to start uploading to the cloud (NightScout)??__
-  
-  Follow the steps for [connecting xDrip to NightScout](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Uploading-from-xDrip-to-NightScout)
+  * Follow the steps for [connecting xDrip to NightScout](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Uploading-from-xDrip-to-NightScout)

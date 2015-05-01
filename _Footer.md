@@ -1,5 +1,5 @@
-## [Project Site](http://stephenblackwasalreadytaken.github.io/xDrip/)
-## [Download App](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Download-Current-Version)
+##### * [Project Site](http://stephenblackwasalreadytaken.github.io/xDrip/)
+##### * [Download App](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Download-Current-Version)
 
 ##### xDrip for Dexcom Share Links:
 * [Getting Started with Dexcom Share](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/xDrip-with-Dexcom-Share)

@@ -8,3 +8,7 @@
 * [Getting Started with xDrip Bridge](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/xDrip-Wireless-Bridge)
 * [What you need & Diagrams](https://github.com/StephenBlackWasAlreadyTaken/xDrip/blob/master/hardware_setup.md)
 * [Wixel App](https://github.com/StephenBlackWasAlreadyTaken/wixel-xDrip)
+
+##### Other Links:
+* [Wifi Wixel Mesh Network Setup](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Wifi-Wixel-Network-Setup)
+* [Calibration Check-ins](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Calibration-Check-Ins)

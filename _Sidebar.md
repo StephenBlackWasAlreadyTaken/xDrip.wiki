@@ -5,5 +5,5 @@
 * [Getting Started with Dexcom Share](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/xDrip-with-Dexcom-Share)
 
 ##### xDrip wireless Bridge Links:
-* [What you need & Diagrams](https://github.com/StephenBlackWasAlreadyTaken/xDrip/blob/gh-pages/hardware_setup.md)
+* [What you need & Diagrams](https://github.com/StephenBlackWasAlreadyTaken/xDrip/blob/master/hardware_setup.md)
 * [Wixel App](https://github.com/StephenBlackWasAlreadyTaken/wixel-xDrip)

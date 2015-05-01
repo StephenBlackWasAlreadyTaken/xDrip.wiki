@@ -21,7 +21,7 @@
 * [xDrip Case](http://www.thingiverse.com/thing:656398)
 
 
-<a href="http://i.imgur.com/0JW0QAz.jpg"><img src="http://i.imgur.com/0JW0QAz.jpg" align="left" height="350" ></a>
-<a href="http://i.imgur.com/8xIdz5w.jpg"><img src="http://i.imgur.com/8xIdz5w.jpg" align="left" height="350" ></a>
-<a href="http://i.imgur.com/sPigNfb.jpg"><img src="http://i.imgur.com/sPigNfb.jpg" align="left" height="350" ></a>
-<a href="http://i.imgur.com/rbyaOMb.jpg"><img src="http://i.imgur.com/rbyaOMb.jpg" align="left" height="350" ></a>
+<a href="http://i.imgur.com/0JW0QAz.jpg"><img src="http://i.imgur.com/0JW0QAz.jpg" align="left" height="310" ></a>
+<a href="http://i.imgur.com/8xIdz5w.jpg"><img src="http://i.imgur.com/8xIdz5w.jpg" align="left" height="310" ></a>
+<a href="http://i.imgur.com/sPigNfb.jpg"><img src="http://i.imgur.com/sPigNfb.jpg" align="left" height="310" ></a>
+<a href="http://i.imgur.com/rbyaOMb.jpg"><img src="http://i.imgur.com/rbyaOMb.jpg" align="left" height="310" ></a>

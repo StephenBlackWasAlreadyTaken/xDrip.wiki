@@ -2,7 +2,7 @@
 ###### Use the links on the right and below to find what you need!
 
 
-###### Please note that it is the SAME APP wether you connect xDrip wirelessly with your Dexcom Share receiver or if you build a wireless bridge, but each requires slightly different setup, please refer to the startup guides
+###### Please note that it is the SAME APP whether you connect xDrip wirelessly with your Dexcom Share receiver or if you build a wireless bridge, but each requires slightly different setup, please refer to the startup guides
 
 ***
 

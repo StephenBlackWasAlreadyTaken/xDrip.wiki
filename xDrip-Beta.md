@@ -1,0 +1,24 @@
+### Beta v2.0.0
+
+Changes:
+ * Alarms and Alerts overhaul ([@tzachi-dar](https://github.com/tzachi-dar))
+  * Custom bg alerts that can be set by bg level and time of day
+  * Different volume profiles to be chosen from (Silent, vibrate, ascending, medium, high)
+  * Snooze on notification dismiss
+  * Persistent until snoozed
+  * User can choose different sounds for different levels
+  * Missed reading alerts
+  * Smart snoozing on alerts (If you have previously snoozed an alert and its about to alarm again, if you are trending in the proper direction it will defer alarming, User toggle-able)
+  * Noise value alerts (If your sensor seems to sending a lot of noisy values, you can be alerted, user toggle-able)
+  * Rising and Falling Alerts
+
+ * xBridge Integration ([@jstevensog](https://github.com/jstevensog))
+  * xBridge Battery Monitoring
+  * xBridge collection method
+
+ * Offline Pebble Integration ([@jstevensog](https://github.com/jstevensog))
+  * Repo for the pebble watchface can be found [here](https://github.com/jstevensog/xDrip-pebble)
+  * PWB to install watchface can be found .... hopefully here soon!
+
+ * Statistics/Reports in app ([@AdrianLxM](https://github.com/AdrianLxM) with work from [@mgranberry](https://github.com/mgranberry))
+  * Day, yesterday, 30 day and 90 graphs and statistics

@@ -28,11 +28,17 @@ Changes:
   * widget now has a graph as its background
 
  * Adjustments to function on smaller Screens (watches)
+
  * Ability to upload to Dexcoms servers (Does not yet include the ability to send invites)
+
  * Stability Improvements
+
  * Performance Improvements
+
  * Preferences clean up
+
  * Wakelock improvements
+
  * BugFixes
   * Fix ability to backfill unsent data
   * Fix an issue where a certain arrow may show incorrectly when paired with Dexcom share

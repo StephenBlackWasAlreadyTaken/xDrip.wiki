@@ -17,8 +17,25 @@ Changes:
   * xBridge collection method
 
  * Offline Pebble Integration ([@jstevensog](https://github.com/jstevensog))
-  * Repo for the pebble watchface can be found [here](https://github.com/jstevensog/xDrip-pebble)
-  * PWB to install watchface can be found .... hopefully here soon!
+  * Repo for the pebble watch face can be found [here](https://github.com/jstevensog/xDrip-pebble)
+  * PWB to install watch face can be found .... hopefully here soon!
 
  * Statistics/Reports in app ([@AdrianLxM](https://github.com/AdrianLxM) with work from [@mgranberry](https://github.com/mgranberry))
   * Day, yesterday, 30 day and 90 graphs and statistics
+ 
+ * SparkLine in Persistant notification and Widget background ([@mgranberry](https://github.com/mgranberry))
+  * small graph will display in notification if you tell the app to run in the foreground
+  * widget now has a graph as its background
+
+ * Adjustments to function on smaller Screens (watches)
+ * Ability to upload to Dexcoms servers (Does not yet include the ability to send invites)
+ * Stability Improvements
+ * Performance Improvements
+ * Preferences clean up
+ * Wakelock improvements
+ * BugFixes
+  * Fix ability to backfill unsent data
+  * Fix an issue where a certain arrow may show incorrectly when paired with Dexcom share
+  * Fix a crash that occurred when numbers were typed in for high/low alert values with certain android keyboards
+  * Fix an issue where the phone may fall asleep immediately after retrying new data from the dex share
+  * Fix some typos

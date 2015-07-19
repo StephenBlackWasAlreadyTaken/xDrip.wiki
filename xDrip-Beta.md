@@ -37,7 +37,11 @@ Changes:
 
  * Preferences clean up
 
- * Wakelock improvements
+ * Clicking widget now opens the application ([@AdrianLxM](https://github.com/AdrianLxM))
+
+ * Version number in status screen ([@AdrianLxM](https://github.com/AdrianLxM))
+
+ * Wakelock improvements([@AdrianLxM](https://github.com/AdrianLxM) & [@bhandfast](https://github.com/bhandfast))
 
  * BugFixes
   * Fix ability to backfill unsent data
@@ -45,3 +49,5 @@ Changes:
   * Fix a crash that occurred when numbers were typed in for high/low alert values with certain android keyboards
   * Fix an issue where the phone may fall asleep immediately after retrying new data from the dex share
   * Fix some typos
+  * Fix an issue where noise was not being persisted properly
+  * Fix an issue where dexcom share was sending age adjusted raw data to nightscout

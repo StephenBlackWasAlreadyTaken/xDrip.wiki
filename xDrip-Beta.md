@@ -9,6 +9,7 @@ Changes:
   * User can choose different sounds for different levels
   * Missed reading alerts
   * Smart snoozing on alerts (If you have previously snoozed an alert and its about to alarm again, if you are trending in the proper direction it will defer alarming, User toggle-able)
+  * Smart alerting on alerts (If you have previously snoozed an alert and its about to alarm again, but you have fallen under a different alert category, the new alert will automatically snooze, User toggle-able)
   * Noise value alerts (If your sensor seems to sending a lot of noisy values, you can be alerted, user toggle-able)
   * Rising and Falling Alerts
 
@@ -41,6 +42,8 @@ Changes:
 
  * Version number in status screen ([@AdrianLxM](https://github.com/AdrianLxM))
 
+ * Rest interface updated to use the proper url formatting ([@mgranberry](https://github.com/mgranberry))
+
  * Wakelock improvements([@AdrianLxM](https://github.com/AdrianLxM) & [@bhandfast](https://github.com/bhandfast))
 
  * BugFixes
@@ -51,3 +54,5 @@ Changes:
   * Fix some typos
   * Fix an issue where noise was not being persisted properly
   * Fix an issue where dexcom share was sending age adjusted raw data to nightscout
+  * Fix an issue where below 40 would show 40 rather than LOW
+  * Fix an issue where certain phone themes were making the menu hard to read

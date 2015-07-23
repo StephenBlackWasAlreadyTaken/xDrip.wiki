@@ -28,6 +28,8 @@ Changes:
   * small graph will display in notification if you tell the app to run in the foreground
   * widget now has a graph as its background
 
+ * Barcode scanning!!([@mgranberry](https://github.com/mgranberry) and of course [@ktind](https://github.com/ktind) & the nightscout team who did the initial work!)
+
  * Adjustments to function on smaller Screens (watches)
 
  * Ability to upload to Dexcoms servers (Does not yet include the ability to send invites)
@@ -38,13 +40,15 @@ Changes:
 
  * Preferences clean up
 
+ * Smarter device scanning
+
  * Clicking widget now opens the application ([@AdrianLxM](https://github.com/AdrianLxM))
 
  * Version number in status screen ([@AdrianLxM](https://github.com/AdrianLxM))
 
  * Rest interface updated to use the proper url formatting ([@mgranberry](https://github.com/mgranberry))
 
- * Wakelock improvements([@AdrianLxM](https://github.com/AdrianLxM) & [@bhandfast](https://github.com/bhandfast))
+ * Wakelock improvements([@AdrianLxM](https://github.com/AdrianLxM) & [@bhandfast](https://github.com/bhandfast) & [@mgranberry](https://github.com/mgranberry))
 
  * BugFixes
   * Fix ability to backfill unsent data
@@ -56,3 +60,4 @@ Changes:
   * Fix an issue where dexcom share was sending age adjusted raw data to nightscout
   * Fix an issue where below 40 would show 40 rather than LOW
   * Fix an issue where certain phone themes were making the menu hard to read
+  * Fix an issue the latest android os would have trouble scanning

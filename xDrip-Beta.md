@@ -16,6 +16,8 @@ Changes:
  * xBridge Integration ([@jstevensog](https://github.com/jstevensog))
   * xBridge Battery Monitoring
   * xBridge collection method
+  * Read the awesome docs John put together [here](https://github.com/jstevensog/wixel-sdk/blob/master/apps/xBridge2/xBridge2.pdf)
+  * ^^Did you read it yet?? Because you should, its great!
 
  * Offline Pebble Integration ([@jstevensog](https://github.com/jstevensog))
   * Special thanks to Kevin Lee, Kate Farnsworth and Christine Deltrap (whos work this is based off of!)

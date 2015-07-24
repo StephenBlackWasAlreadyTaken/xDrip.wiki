@@ -63,3 +63,7 @@ Changes:
   * Fix an issue where below 40 would show 40 rather than LOW
   * Fix an issue where certain phone themes were making the menu hard to read
   * Fix an issue the latest android os would have trouble scanning
+
+
+#### Confused about some of the settings?
+ - Check out some of the info I have started to put together on them [here](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Settings)

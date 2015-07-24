@@ -18,8 +18,10 @@ Changes:
   * xBridge collection method
 
  * Offline Pebble Integration ([@jstevensog](https://github.com/jstevensog))
+  * Special thanks to Kevin Lee, Kate Farnsworth and Christine Deltrap (whos work this is based off of!)
+  * Download and install it [here](https://github.com/jstevensog/xDrip-pebble/blob/master/build/xDrip-pebble.pbw)
   * Repo for the pebble watch face can be found [here](https://github.com/jstevensog/xDrip-pebble)
-  * PWB to install watch face can be found .... hopefully here soon!
+  
 
  * Statistics/Reports in app ([@AdrianLxM](https://github.com/AdrianLxM) with work from [@mgranberry](https://github.com/mgranberry))
   * Day, yesterday, 30 day and 90 graphs and statistics

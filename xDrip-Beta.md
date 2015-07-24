@@ -1,4 +1,4 @@
-### [Beta v2.0.0 (click here to download)](http://bit.ly/xdrip2-beta)
+### [Beta v2.0.0 (click here to download)](http://bit.ly/1VD8yJW)
 
 Changes:
  * Alarms and Alerts overhaul ([@tzachi-dar](https://github.com/tzachi-dar))

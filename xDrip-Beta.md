@@ -1,4 +1,4 @@
-### [Beta v2.0.0 (click here to download)](http://bit.ly/1VD8yJW)
+### [Beta v2.0.0 (click here to download)](http://bit.ly/xDrip-2-0-Beta)
 
 Changes:
  * Alarms and Alerts overhaul ([@tzachi-dar](https://github.com/tzachi-dar))

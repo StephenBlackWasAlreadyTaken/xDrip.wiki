@@ -2,9 +2,11 @@
 #### Bg units
   - choose from mmol and mgdl, this will impact the way the data is displayed
     in the app
+
 #### High Value
  - the value that will be represented by a yellow line on your graph, any
    values above this line will show as yellow, this no longer impacts alarms
+
 #### Low Value
  - the value that will be represented by a red line on your graph, any values
    below this will show in red, this also does not impact any alarms

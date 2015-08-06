@@ -1,3 +1,26 @@
+### [Beta2 v2.0.1 (click here to download)](http://bit.ly/1IseUTg)
+Additions:
+ * Added an errors screen where users can view recently thrown errors for troubleshooting (found in settings)
+ * Vibrate on notifications can now be toggled on and off
+ * Support for Pebble Time
+
+BugFixes:
+ * Fixed a crash that happened when run in foreground was enabled but there was no data to display
+ * Fixed a crash that happened when a lollipop user had bluetooth turned off and hit scan bt devices
+ * Fixed a crash that happened if you opened and closed the app super fast!
+ * Updated the graphing library to hopefully fix a rare crash
+ * Fixed an error where changing a collection service did not take place right away
+ * Attempted to fix an error that may have been preventing certain secrets from working on the new nightscout.net
+ * Fixed an issue where hitting an option in the drawer would sometimes open the wrong window
+ * Unified deltas across the app
+
+**PEBBLE USERS** 
+
+Please note that if you want to use the offline watchface after updating to this app you will need to uninstall the watchface and then grab the newest version of the xDrip watchface from the pebble store. 
+>  the xDrip watch face no longer includes vibrations for BGL alerts. These are now all done in the xDrip BGL alerts code, and sent to the watch as notifications.
+This means that you must enable Third Party App Notifications in the Pebble or Pebble Time app Notifications settings on the phone, and ensure either All Apps, or xDrip is selected to send notifications.
+
+You can grab the latest watchface here: [https://apps.getpebble.com/applications/55b97282a06a0eb253000094](https://apps.getpebble.com/applications/55b97282a06a0eb253000094)
 ### [Beta v2.0.0 (click here to download)](http://bit.ly/xDrip-2-0-Beta)
 
 Changes:

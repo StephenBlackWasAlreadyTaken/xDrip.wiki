@@ -1,3 +1,12 @@
+### [Beta3 v2.0.2 (click here to download)](http://bit.ly/1Nmj5qq)
+Additions:
+ * Fixed Dexcom Share server uploading
+ * Added Dexcom Share Follower management (under settings > Dexcom Share Server Upload > Manage followers)
+ * Added transmitter battery level to the System Status page (relevant for wixel users) ([@AdrianLxM](https://github.com/AdrianLxM))
+ * Updated Mongo Library to support new Mongo DB versions ([@AdrianLxM](https://github.com/AdrianLxM))
+ * Added calibration entries to graph ([@JacoCronje](https://github.com/JacoCronje))
+ * Fixed an issue where sensors over 25 days old displayed as negatives ([@JacoCronje](https://github.com/JacoCronje))
+
 ### [Beta2 v2.0.1 (click here to download)](http://bit.ly/1IseUTg)
 Additions:
  * Added an errors screen where users can view recently thrown errors for troubleshooting (found in settings)

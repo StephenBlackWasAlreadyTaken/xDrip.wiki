@@ -1,3 +1,11 @@
+
+### [Beta4 v2.0.3 (click here to download)](https://drive.google.com/file/d/0B9-XAGxWboTmYTBvNVV0V2JwbUU/view?usp=sharing)
+Additions:
+ * Mongo3 support for reals this time
+ * BGs read aloud ([@AdrianLxM](https://github.com/AdrianLxM))
+ * Sensor location data collection (for algorithm improvements) ([@tzachi-dar](https://github.com/tzachi-dar))
+ * Various minor bugfixes
+
 ### [Beta3 v2.0.2 (click here to download)](http://bit.ly/1Nmj5qq)
 Additions:
  * Fixed Dexcom Share server uploading

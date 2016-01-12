@@ -138,4 +138,4 @@ Changes:
  - Check out some of the info I have started to put together on them [here](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Settings)
 
 #### Find anything Wrong? Any Crashes?
- - Please File an issue [here](https://github.com/StephenBlackWasAlreadyTaken/xDrip/issues) and be sure to start the description with [BETA]
+ - Please File an issue [here](https://github.com/StephenBlackWasAlreadyTaken/xDrip-Experimental/issues) and be sure to start the description with [BETA]

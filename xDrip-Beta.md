@@ -1,6 +1,6 @@
 ### [Beta5 v2.0.5_1 update 1 (click here to download)](https://bitly.com/xdrip205x1)
 Updates to 2.0.5:
- * **Update 2.0.5_1: fix an issue with Share upload (programme crashed)**
+ * **Update 2.0.5_1: fix an issue with Share upload (programme crashed)** - Matthias
 
 Changes:
  * Sending Raw to NightWatch - Adrian

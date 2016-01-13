@@ -1,4 +1,7 @@
-### [Beta5 v2.0.5 (click here to download)](https://bitly.com/1ZXNBL3)
+### [Beta5 v2.0.5_1 update 1 (click here to download)](https://bitly.com/xdrip205x1)
+Updates to 2.0.5:
+ * **Update 2.0.5_1: fix an issue with Share upload (programme crashed)**
+
 Changes:
  * Sending Raw to NightWatch - Adrian
  * Wifi-Wixel overhaul - mostly Tzachi & jamorham
@@ -25,6 +28,9 @@ _A note regarding Marshmallow (Android 6) in **Cyanogen-Mod** flavour:_
 _CM-Android has the "privacy guard" that by default has location services disabled for the app and will only ask you if you want to allow them If xDrip would actually access gps services (what is doesn't)._
 _You have to enable the permission for location services manually in the system settings (Settings > apps > xdrip)._
 _Thanks to @LadyViktoria who found this solution._
+
+old: [Beta5 v2.0.5 (click here to download)](https://bitly.com/1ZXNBL3)
+
 
 ### [Beta4 v2.0.3 (click here to download)](https://drive.google.com/file/d/0B9-XAGxWboTmYTBvNVV0V2JwbUU/view?usp=sharing)
 Additions:

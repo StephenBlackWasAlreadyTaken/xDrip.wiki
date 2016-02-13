@@ -24,9 +24,9 @@ Changes:
  * Backfilling on Rest-Upload and other upload teaks and bugfixes - Matthias, Tzachi, Adrian
  * Improvements in data upload and less local db growth - Tzachi
 
-_A note regarding Marshmallow (Android 6) in **Cyanogen-Mod** flavour:_
-_CM-Android has the "privacy guard" that by default has location services disabled for the app and will only ask you if you want to allow them If xDrip would actually access gps services (what is doesn't)._
-_You have to enable the permission for location services manually in the system settings (Settings > apps > xdrip)._
+_A note regarding Marshmallow (Android 6) in **Cyanogen-Mod** and **Google Nexus** flavour:_
+_These versions of Android have the "privacy guard" that by default has location services disabled for the app and will only ask you if you want to allow them if xDrip would actually access GPS services (which it doesn't)._
+_You have to enable the permission for location services manually in the system settings (Settings > apps > xdrip > Permissions)._
 _Thanks to @LadyViktoria who found this solution._
 
 old: [Beta5 v2.0.5 (click here to download)](https://bitly.com/1ZXNBL3)

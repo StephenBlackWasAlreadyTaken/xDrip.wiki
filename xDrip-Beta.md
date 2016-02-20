@@ -1,5 +1,6 @@
-### [Beta5 v2.0.5_1 update 1 (click here to download)](https://bitly.com/xdrip205x1)
+### [Beta5 v2.0.5_2 update 2 (click here to download)](http://bit.ly/xDripBeta205_2)
 Updates to 2.0.5:
+ * **Update 2.0.5_2: fix an issue Android Wear (watch faces crashed)** - Adrian
  * **Update 2.0.5_1: fix an issue with Share upload (programme crashed)** - Matthias
 
 Changes:
@@ -29,7 +30,9 @@ _These versions of Android have the "privacy guard" that by default has location
 _You have to enable the permission for location services manually in the system settings (Settings > apps > xdrip > Permissions)._
 _Thanks to @LadyViktoria who found this solution._
 
-old: [Beta5 v2.0.5 (click here to download)](https://bitly.com/1ZXNBL3)
+old:
+[Beta5 v2.0.5_1 update 1 (click here to download)](https://bitly.com/xdrip205x1) 
+[Beta5 v2.0.5 (click here to download)](https://bitly.com/1ZXNBL3)
 
 
 ### [Beta4 v2.0.3 (click here to download)](https://drive.google.com/file/d/0B9-XAGxWboTmYTBvNVV0V2JwbUU/view?usp=sharing)

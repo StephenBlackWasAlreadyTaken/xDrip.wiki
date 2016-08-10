@@ -1,4 +1,6 @@
 ### [Beta5 v2.0.5_2 update 2 (click here to download)](http://bit.ly/xDripBeta205_2)
+Pebble-Watchface: [https://apps.getpebble.com/applications/55b97282a06a0eb253000094](https://apps.getpebble.com/applications/55b97282a06a0eb253000094)
+Pebble-Round (workaround): [http://bit.ly/pbw-xdrip-round](http://bit.ly/pbw-xdrip-round)
 Updates to 2.0.5:
  * **Update 2.0.5_2: fix an issue Android Wear (watch faces crashed)** - Adrian
  * **Update 2.0.5_1: fix an issue with Share upload (programme crashed)** - Matthias

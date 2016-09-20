@@ -1,3 +1,23 @@
+### [Beta6 v2.0.6 (click here to download)](http://bit.ly/xDrip206)
+
+Changes:
+ * Range lines on Widget (Adrian)
+ * Extra status line for calibration and today's stats. (Adrian & Tzachi)
+ * Feedback from @Timomer's HAPP shown on watchfaces (Adrian)
+ * Settings Export (Jamorham)
+ * A lot of stability fixes (Tzachi & Adrian)
+ * G5 G5 G5 G5 and G5!!!! (John Costik)
+ * Filtered Data on Chart (Jamorham)
+ * LimiTTer support (Adrian)
+ * xBridg+Wifi-Wixel (Tzachi)
+ * All alars deletable (disable) (Tzachi)
+ * Restrict range for calibration entries (Adrian)
+ * Pebble-Trend watchface (John Stevens)
+
+When you intend to use G5 please also join the tester group (https://www.facebook.com/groups/1021594524580709/?fref=nf).
+Also see http://www.nightscout.info/wiki/labs/xdrip-with-dexcom-g5-support-beta
+
+
 ### [Beta5 v2.0.5_2 update 2 (click here to download)](http://bit.ly/xDripBeta205_2)
 Pebble-Watchface: [https://apps.getpebble.com/applications/55b97282a06a0eb253000094](https://apps.getpebble.com/applications/55b97282a06a0eb253000094)
 Pebble-Round (workaround): [http://bit.ly/pbw-xdrip-round](http://bit.ly/pbw-xdrip-round)

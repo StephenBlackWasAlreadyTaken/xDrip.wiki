@@ -1,4 +1,7 @@
-### Beta6 v2.0.6 (Problems with calibration algorithm, fix coming soon !!!)
+### [Beta6 v2.0.6_1 update 1 (click here to download)](http://bit.ly/xDrip206-1) 
+ * Emergency fix for calibration algorithm (DIY receiver and G5).
+
+### Beta6 v2.0.6 (Problems with calibration algorithm! If you use a DIY receiver or G5, please upgrade or use a previous version)
 
 Changes:
  * Range lines on Widget (Adrian)

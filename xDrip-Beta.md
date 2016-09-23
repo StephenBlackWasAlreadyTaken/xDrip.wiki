@@ -1,4 +1,4 @@
-### [Beta6 v2.0.6 (click here to download)](http://bit.ly/xDrip206)
+### Beta6 v2.0.6 (Problems with calibration algorithm, fix coming soon !!!)
 
 Changes:
  * Range lines on Widget (Adrian)

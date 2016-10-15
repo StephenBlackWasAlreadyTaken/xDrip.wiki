@@ -13,3 +13,4 @@
 * [BETA](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/xdrip-beta)
 * [Wifi Wixel Mesh Network Setup](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Wifi-Wixel-Network-Setup)
 * [Calibration Check-ins](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Calibration-Check-Ins)
+* [Troubleshooting](https://github.com/StephenBlackWasAlreadyTaken/xDrip/wiki/Troubleshooting)

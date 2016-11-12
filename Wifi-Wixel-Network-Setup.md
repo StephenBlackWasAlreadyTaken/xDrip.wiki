@@ -45,7 +45,7 @@ If multiple devices are connected its important that they all are set to the sam
 
 * Make sure that on the settings you allow to install programs from unknown sources. _(settings->security->unknown sources)._
 
-* run "git clone https://github.com/tzachi-dar/dexterity.git" and run gradlew build to generate an APK.
+* run "git clone https://github.com/tzachi-dar/dexterity.git" and run gradlew build to generate an APK. (Note on newer versions of Android Studio the build might fail with `Could not find method runProguard()` if so, [try this](http://stackoverflow.com/a/27306881/1901781) 
 _I usually send the apk to myself through email and install it on the mini-pc from there._
 
 * Connect the wixel to the mini-pc. A popup will ask you what program to connect to this USB port. choose dexterity and make sure it will always be used.

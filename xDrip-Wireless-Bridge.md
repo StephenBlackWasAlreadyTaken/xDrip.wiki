@@ -1,4 +1,4 @@
-### Note the instructions below for soldering your DIY bridge are for the older wixel-dexdrip code, which has been deprecated. The newer xDrip2.wlx firmware requires a different circuit and different resistors. INstructions for the new circuit [can be found here](https://github.com/jstevensog/wixel-sdk/tree/master/apps/xBridge2) in xBridge2.pdf
+### _Note the instructions below for soldering your DIY bridge are for the older wixel-dexdrip code, which has been deprecated. The newer xDrip2.wxl firmware requires a different circuit and different resistors. Instructions for the new circuit [can be found here](https://github.com/jstevensog/wixel-sdk/tree/master/apps/xBridge2) in xBridge2.pdf_
 
 ### What is it?
 * A wireless bluetooth bridge that lets your phone pick up readings from your Dexcom transmitter which means **More convenient access to your data and less bulk!!**

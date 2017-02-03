@@ -5,11 +5,14 @@
 
 ***
 
-## Version 1.0.1
+### Download newer Nightscout version here: [xDrip-plus-latest.apk](https://bit.do/xdrip-plus)
+[Nightscout xDrip+ source repository and project page](https://github.com/NightscoutFoundation/xDrip)
 
-### Download: [xDrip-v1.0.1.apk](http://bit.ly/1JcWhEk)
+___
 
-### New in this version:
+~~Download old: [xDrip-v1.0.1.apk](http://bit.ly/1JcWhEk)~~  
+
+### In this version:
  * Dexcom Share Support
  * Raw Data Support
  * Foreground service collection for all bluetooth collection methods

@@ -73,4 +73,4 @@
    to bad sensor data you will be alerted
  - Missed Reading alerts - get alerted if multiple readings are Missed
  - Rising/Falling alerts - get notified when things are changing rapidly
- - None of these alerts re-reaise, they all auto snooze
+ - None of these alerts re-raise, they all auto snooze

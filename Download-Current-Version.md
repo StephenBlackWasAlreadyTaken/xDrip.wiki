@@ -1,6 +1,6 @@
 ***
 
-### Download newest Nightscout version here: [xDrip-plus-latest.apk](https://bit.do/xdrip-plus)
+### Download newest Nightscout version here: [xDrip-plus-latest.apk](https://linkify.me/tbppf2w)
 [Nightscout xDrip+ source repository and project page](https://github.com/NightscoutFoundation/xDrip)
 
 ___
